@@ -1,16 +1,32 @@
 using UnityEngine;
+using Gamekit3D;
 
-public class Rotating_Cube : MonoBehaviour
+public class BoxRotation : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public Animator boxAnimator;
+
     void Start()
     {
-        
+        boxAnimator.speed = 0f;
     }
 
-    // Update is called once per frame
-    void Update()
+    private void OnTriggerEnter(Collider other)
     {
-        
+        if (other.CompareTag("Player"))
+        {
+            boxAnimator.speed = 1f;
+
+            Debug.Log("Ellen entered the area");
+        }
+    }
+
+    private void OnTriggerExit(Collider other)
+    {
+        if (other.CompareTag("Player"))
+        {
+            boxAnimator.speed = 0f;
+
+            Debug.Log("Ellen left the area");
+        }
     }
 }
