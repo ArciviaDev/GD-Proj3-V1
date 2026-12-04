@@ -1,15 +1,3 @@
-fileFormatVersion: 2
-guid: a40f700b482691c4493040d9b4a65d87
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 11400000
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Art/Animations/Timeline/Level01_Door02.playable
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:d2345320ec2d6133e8ed21e9395783b89d11cbe09c8239014ef059168393d0c5
+size 413

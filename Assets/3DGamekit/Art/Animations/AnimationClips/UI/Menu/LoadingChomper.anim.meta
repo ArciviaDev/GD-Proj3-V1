@@ -1,15 +1,3 @@
-fileFormatVersion: 2
-guid: 1ae7a624d3b27ac43a2cd849a452c9ee
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 7400000
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Art/Animations/AnimationClips/UI/Menu/LoadingChomper.anim
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:f1f2938e21b44d601a7eed13bf2c76b3d9e7a897ebaf441232b9bc546ea4e8bd
+size 422

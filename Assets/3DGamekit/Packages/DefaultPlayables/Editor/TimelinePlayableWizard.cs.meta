@@ -1,18 +1,3 @@
-fileFormatVersion: 2
-guid: 01cfeabdfa5f36740b2b9c9658bbb29e
-MonoImporter:
-  externalObjects: {}
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/DefaultPlayables/Editor/TimelinePlayableWizard.cs
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:0a916a2ccca301d0b3c9a908f43fd94a351ef98ee49ba94333b1e9683d85e66b
+size 478

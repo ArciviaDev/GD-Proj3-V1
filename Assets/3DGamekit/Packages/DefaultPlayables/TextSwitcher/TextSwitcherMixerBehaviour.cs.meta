@@ -1,18 +1,3 @@
-fileFormatVersion: 2
-guid: 8a4266a3acde3c24e995780329819997
-MonoImporter:
-  externalObjects: {}
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/DefaultPlayables/TextSwitcher/TextSwitcherMixerBehaviour.cs
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:607f07804b1a0d605d510090be0bd09eaf7e63c2b04708800a3a03b7f8f08d0e
+size 488

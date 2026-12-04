@@ -1,18 +1,3 @@
-fileFormatVersion: 2
-guid: a217f65052ddf094ba45e737b2428b1c
-MonoImporter:
-  externalObjects: {}
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/DefaultPlayables/LightControl/Editor/LightControlDrawer.cs
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:3ae10b53d4227b940e860c19b9217093045bccfcf7e69472e99c97e44e937cb1
+size 487

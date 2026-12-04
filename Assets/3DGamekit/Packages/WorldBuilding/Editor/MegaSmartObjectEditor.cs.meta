@@ -1,18 +1,3 @@
-fileFormatVersion: 2
-guid: 0b6fa94aafa6a4457b168f32f5a7cc5b
-MonoImporter:
-  externalObjects: {}
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/WorldBuilding/Editor/MegaSmartObjectEditor.cs
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:41d35cebbef6903a9403d14c2d01ab586b2e2c2e210c3bd25ed04d1f9d39890e
+size 474

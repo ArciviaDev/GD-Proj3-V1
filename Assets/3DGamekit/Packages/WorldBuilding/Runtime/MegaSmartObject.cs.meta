@@ -1,18 +1,3 @@
-fileFormatVersion: 2
-guid: 7b749b801ef2a4e389fe406585d21db8
-MonoImporter:
-  externalObjects: {}
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/WorldBuilding/Runtime/MegaSmartObject.cs
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:6728b30e390e76b1ffe37817308ea41f353170cd6130683a7bddb40c0e69be46
+size 469

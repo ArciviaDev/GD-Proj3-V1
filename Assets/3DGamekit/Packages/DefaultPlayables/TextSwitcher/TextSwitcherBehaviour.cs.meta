@@ -1,18 +1,3 @@
-fileFormatVersion: 2
-guid: 6480896635305a7418e42ec32d3c64d3
-MonoImporter:
-  externalObjects: {}
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/DefaultPlayables/TextSwitcher/TextSwitcherBehaviour.cs
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:a016f2c4262f2d12c84798772d0efb766ea36169678812199bd74fa196aff2fe
+size 483

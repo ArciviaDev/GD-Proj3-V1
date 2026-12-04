@@ -1,18 +1,3 @@
-fileFormatVersion: 2
-guid: 8417b9f443e6be94685dece105840166
-MonoImporter:
-  externalObjects: {}
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/DefaultPlayables/StandardMaterialEmission/Editor/StandardMaterialEmissionDrawer.cs
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:df74c451a7d7c0302a99869035643efa0484733b85ec83fd1e6d937583a8d35a
+size 511

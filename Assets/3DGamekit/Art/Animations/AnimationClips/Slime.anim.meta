@@ -1,15 +1,3 @@
-fileFormatVersion: 2
-guid: 7b3d21f5d906e9b4fa38148c40e84ed6
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 7400000
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Art/Animations/AnimationClips/Slime.anim
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:f9b942a688d08168736a55da69d5983cf1aa0feb2725db8ecc0deaa8b262701f
+size 405

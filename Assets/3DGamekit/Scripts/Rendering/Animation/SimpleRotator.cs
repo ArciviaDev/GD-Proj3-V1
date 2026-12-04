@@ -1,21 +1,3 @@
-using System;
-using UnityEngine;
-
-public class SimpleRotator : MonoBehaviour
-{
-    [SerializeField] private float speed = 90;
-    
-    private Quaternion _initialRotation = Quaternion.identity;
-    private float _currentAngle = 0;
-
-    private void Awake()
-    {
-        _initialRotation = transform.rotation;
-    }
-
-    public void Update()
-    {
-        _currentAngle = Mathf.Repeat(_currentAngle + speed*Time.deltaTime, 360);
-        this.transform.rotation =  Quaternion.AngleAxis(_currentAngle, Vector3.up) * _initialRotation;;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:bbda24738c94de9531ca3a9cdf8467ee3a25e215ef8781a891313ca8cccb382e
+size 541

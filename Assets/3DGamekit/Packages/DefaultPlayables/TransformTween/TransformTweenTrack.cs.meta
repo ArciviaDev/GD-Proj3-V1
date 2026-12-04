@@ -1,18 +1,3 @@
-fileFormatVersion: 2
-guid: f2e6ab84ba07902498da4807885565cb
-MonoImporter:
-  externalObjects: {}
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/DefaultPlayables/TransformTween/TransformTweenTrack.cs
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:d5501df724a10470fbcd2fee8a36626469cd26e2e6954b8875c4ac2efc013dc5
+size 483

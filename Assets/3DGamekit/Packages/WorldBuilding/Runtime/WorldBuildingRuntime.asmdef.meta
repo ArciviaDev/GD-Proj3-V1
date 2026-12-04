@@ -1,14 +1,3 @@
-fileFormatVersion: 2
-guid: 0346015790c184d4a9f485701be9d95a
-AssemblyDefinitionImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/WorldBuilding/Runtime/WorldBuildingRuntime.asmdef
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:1bc47151b9e463d8cf1192e7b8a15b50d57556fe12eca68897dbbe39b078ae88
+size 401

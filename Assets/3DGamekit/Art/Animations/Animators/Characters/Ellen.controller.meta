@@ -1,15 +1,3 @@
-fileFormatVersion: 2
-guid: b7c146d79b5d0df4bbddbb87906b0bc6
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 9100000
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Art/Animations/Animators/Characters/Ellen.controller
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:8b2699c67a9aa9218fcf5f84d7c747640990d7caa9c69e9293757346c3a9092c
+size 417

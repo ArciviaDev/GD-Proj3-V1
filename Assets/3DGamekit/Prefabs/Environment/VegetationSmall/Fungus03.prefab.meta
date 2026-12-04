@@ -1,14 +1,3 @@
-fileFormatVersion: 2
-guid: e8b3ea9c4827c604d8f61a0397c54144
-PrefabImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Prefabs/Environment/VegetationSmall/Fungus03.prefab
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:4a9129d9a8d2118f99117229afb688d74503ab376545c7bfb6fdc690c3a0a210
+size 382

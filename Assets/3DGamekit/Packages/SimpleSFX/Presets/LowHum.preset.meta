@@ -1,15 +1,3 @@
-fileFormatVersion: 2
-guid: 03e5faa5a6d0e4e5bb88db31ae2dea73
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 2655988077585873504
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/SimpleSFX/Presets/LowHum.preset
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:5de66cee43c242838b1ce10a5d8f8572f5eb7c9989ec0f295ec4c796563b18bc
+size 417

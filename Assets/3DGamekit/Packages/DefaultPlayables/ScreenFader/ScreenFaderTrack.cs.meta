@@ -1,18 +1,3 @@
-fileFormatVersion: 2
-guid: 6a8190b9dc143d64ab3322e49af85f7b
-MonoImporter:
-  externalObjects: {}
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/DefaultPlayables/ScreenFader/ScreenFaderTrack.cs
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:af5fcf9e1445a37443008e3f566dcfd91b1633ac69518476aa426436a2e1afb4
+size 477

@@ -1,15 +1,3 @@
-fileFormatVersion: 2
-guid: 0d8d3964814731b43ba4209b4a91db90
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 7400000
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Art/Animations/AnimationClips/UI/HUD/HealthIconInactive.anim
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:4c7e4b67ba3337eceb171aa5a5068b1aa89bfd202c5e02ea12686655524cd11e
+size 425

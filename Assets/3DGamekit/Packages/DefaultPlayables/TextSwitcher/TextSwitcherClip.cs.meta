@@ -1,18 +1,3 @@
-fileFormatVersion: 2
-guid: d4d683f551d33a84db12bb6fa65573f9
-MonoImporter:
-  externalObjects: {}
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/DefaultPlayables/TextSwitcher/TextSwitcherClip.cs
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:d8120e36128dacea7dd3d05f91a7266e97f6a7ca72017d85e89dcdc67b5ab4ba
+size 478

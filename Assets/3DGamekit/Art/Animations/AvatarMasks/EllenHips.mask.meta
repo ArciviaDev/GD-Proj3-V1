@@ -1,15 +1,3 @@
-fileFormatVersion: 2
-guid: b66503da0c19eaf48a7fdca76ed9324a
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 31900000
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Art/Animations/AvatarMasks/EllenHips.mask
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:aad21a07bc0d6b4b3340bc6337259cc7c097930a293b4b2200aa26a290e1e628
+size 407

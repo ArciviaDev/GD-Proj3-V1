@@ -1,15 +1,3 @@
-fileFormatVersion: 2
-guid: 2225a4eb86bfd704a9026aa82b3853b5
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 7400000
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Art/Animations/AnimationClips/UI/HUD/KeyIconGain.anim
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:2b84daee3d65597455f21a449752979bffe83f1017776becb99dc57bb4556889
+size 418

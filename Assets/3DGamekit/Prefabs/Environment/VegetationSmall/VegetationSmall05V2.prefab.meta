@@ -1,14 +1,3 @@
-fileFormatVersion: 2
-guid: 87aac285f156b63498c272a037a71035
-PrefabImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Prefabs/Environment/VegetationSmall/VegetationSmall05V2.prefab
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:52ccd34851fbdc85134ddfb514060a3028de01ae9df9ac081596cd8146170a3d
+size 393

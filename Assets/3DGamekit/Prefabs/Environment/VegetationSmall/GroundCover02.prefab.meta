@@ -1,14 +1,3 @@
-fileFormatVersion: 2
-guid: f7510917c44a4c840bc4687b6d531960
-PrefabImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Prefabs/Environment/VegetationSmall/GroundCover02.prefab
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:9c5685cebcaec674bf6e943ff043a5f78922ee04470ea9f5f59a91811de78561
+size 387

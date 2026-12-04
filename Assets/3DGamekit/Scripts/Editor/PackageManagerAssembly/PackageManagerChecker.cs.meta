@@ -1,18 +1,3 @@
-fileFormatVersion: 2
-guid: 315aaff6e02bb5c419ff7911f83230b3
-MonoImporter:
-  externalObjects: {}
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Scripts/Editor/PackageManagerAssembly/PackageManagerChecker.cs
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:3518d249f118da693d898d08cf1bf37819b10ba492f53349a85bb83e6707cc12
+size 482

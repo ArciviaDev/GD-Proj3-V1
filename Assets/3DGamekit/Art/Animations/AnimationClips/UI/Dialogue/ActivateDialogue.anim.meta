@@ -1,15 +1,3 @@
-fileFormatVersion: 2
-guid: 457e7ae49b7b1664d9ae0886aa5f1965
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 7400000
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Art/Animations/AnimationClips/UI/Dialogue/ActivateDialogue.anim
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:9f7f87100f0ab7c40e712ee7fbd18ecad032464f794671ac277f86439a4db61d
+size 428

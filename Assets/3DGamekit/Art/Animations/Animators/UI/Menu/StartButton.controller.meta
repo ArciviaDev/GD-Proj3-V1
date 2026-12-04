@@ -1,15 +1,3 @@
-fileFormatVersion: 2
-guid: 1219262426fbe81428303d2568e9f491
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 9100000
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Art/Animations/Animators/UI/Menu/StartButton.controller
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:4609464ea60acd5552abf7784bb151e5fcc7185077d32364f703eedc926d8996
+size 420

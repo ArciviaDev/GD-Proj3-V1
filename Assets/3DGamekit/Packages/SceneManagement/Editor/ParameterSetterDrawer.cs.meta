@@ -1,18 +1,3 @@
-fileFormatVersion: 2
-guid: df21436873291974884a9b1866df6d3f
-MonoImporter:
-  externalObjects: {}
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/SceneManagement/Editor/ParameterSetterDrawer.cs
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:41a119d11b9387597b5852a1e4367e27b1127c3a1ef305b78bba85c4d1ac8673
+size 476

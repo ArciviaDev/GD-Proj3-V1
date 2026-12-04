@@ -1,15 +1,3 @@
-fileFormatVersion: 2
-guid: 0d805657d55fb684996d65c4f03f68fa
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 22100000
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Art/Animations/Animators/UI/Menu/GameOverCanvas.overrideController
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:720c47077f38ef68c6682ccdcfecbb466fc4ee86c3887fa3502dbeec3c5a79b2
+size 432

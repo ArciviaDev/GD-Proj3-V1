@@ -1,15 +1,3 @@
-fileFormatVersion: 2
-guid: 97e6ae83ac90d28469094634d82fa04d
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 7400000
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Art/Animations/AnimationClips/Interactables/HealthCrate_Open.anim
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:2c46494250999e8a84dd09dec9fa23887c723d239ecbde9390a394bf253bbb1e
+size 430

@@ -1,18 +1,3 @@
-fileFormatVersion: 2
-guid: 59dbbca4c1441440b9bc3ff6554ba8a6
-MonoImporter:
-  externalObjects: {}
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/Interactive/Runtime/GameCommandHandler.cs
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:1002282fceb3fdaf61bb04be1c143d5d2f2644e66bbceeca4e76cecfaa64d92f
+size 470

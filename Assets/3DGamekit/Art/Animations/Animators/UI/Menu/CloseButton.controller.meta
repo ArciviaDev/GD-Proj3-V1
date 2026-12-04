@@ -1,15 +1,3 @@
-fileFormatVersion: 2
-guid: 1c4c4319d71f0df4aab9d67ac6c486fc
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 9100000
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Art/Animations/Animators/UI/Menu/CloseButton.controller
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:009688849b6a2395bffe818839600bc7c53949fdb794869842c8b5c006d18494
+size 420

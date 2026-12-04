@@ -1,15 +1,3 @@
-fileFormatVersion: 2
-guid: 5aea6bc2b0d674d30b247ad58a47a1e0
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 2655988077585873504
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/SimpleSFX/Presets/BuzzyInsects.preset
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:6ad7716584ac558f2e3c272616b12a67b4a3a48b609b8e107577776bb8cb429d
+size 423

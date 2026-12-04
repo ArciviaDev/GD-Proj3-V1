@@ -1,14 +1,3 @@
-fileFormatVersion: 2
-guid: 4187312f6561358469b288c11ef76477
-PrefabImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Prefabs/Interactables/DoorHugeGateWay.prefab
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:db80ce84b81d256701378149542e66f7c18a2e476ca3fbec58c79f2e111bdf5f
+size 375

@@ -1,15 +1,3 @@
-fileFormatVersion: 2
-guid: 3583eeb538ad7e34b83be1c86d78d823
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 9100000
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Art/Animations/Animators/Characters/Enemy_SpriteSheet_0.controller
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:b5be9d3066516eeb3fac4faa2c073e7fc0ec9a1cab111146e56f024891e92858
+size 431

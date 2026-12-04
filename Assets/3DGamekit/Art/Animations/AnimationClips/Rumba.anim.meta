@@ -1,15 +1,3 @@
-fileFormatVersion: 2
-guid: 7cd07586b318ae54186dcb9b444a3c4e
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 7400000
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Art/Animations/AnimationClips/Rumba.anim
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:1ccca23885834eeb1047a5bc17a2aa20c31fda4382dcab3f52c7750e12df289c
+size 405

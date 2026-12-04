@@ -1,18 +1,3 @@
-fileFormatVersion: 2
-guid: 372c009a9782d4cdd86ccd0ae45d1225
-MonoImporter:
-  externalObjects: {}
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/Interactive/Runtime/OnTeleportEvent.cs
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:b4b68565d13e7a21cc671a64934ae5029b862e37e6c26b94a60ca909f97508b1
+size 467

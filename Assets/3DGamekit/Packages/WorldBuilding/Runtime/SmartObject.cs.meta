@@ -1,18 +1,3 @@
-fileFormatVersion: 2
-guid: 726fa22d01110446dbe1bb0d1226abdd
-MonoImporter:
-  externalObjects: {}
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/WorldBuilding/Runtime/SmartObject.cs
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:e814843d60a2e3392b5f8eb99b2806c98fd79af854ba79790dbd6718906f438b
+size 465

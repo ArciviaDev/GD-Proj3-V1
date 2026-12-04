@@ -1,18 +1,3 @@
-fileFormatVersion: 2
-guid: ec6493b767cf74f0d9596c68f7c53647
-MonoImporter:
-  externalObjects: {}
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/Interactive/Runtime/Actions/SimpleTranslator.cs
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:5d558ff254d7b71c69eeb89a37fff56a33dc22ca8c92dd0a72a1cc62724dce90
+size 476

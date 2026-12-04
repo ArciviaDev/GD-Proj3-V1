@@ -1,18 +1,3 @@
-fileFormatVersion: 2
-guid: b2ec4401c0a9444f08ef24c3b41d581b
-MonoImporter:
-  externalObjects: {}
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/Interactive/Runtime/Actions/SimpleRotator.cs
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:17bd6812cc89bb07abd0a4b3dab7e3c55cd891dcca8a94b5716382fab95a7c54
+size 473

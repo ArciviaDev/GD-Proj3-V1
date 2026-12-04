@@ -1,15 +1,3 @@
-fileFormatVersion: 2
-guid: 669f5849565e2944ab9192ab52a39bd2
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 11400000
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/ProBuilder Data/ProBuilderPreferences.asset
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:2edc330287b3fef84c99ba167b837e3039179613e982ad93ddeb07e68ece1024
+size 418

@@ -1,18 +1,3 @@
-fileFormatVersion: 2
-guid: 908e4ef1cebd0456ebfbd1ea4107cf77
-MonoImporter:
-  externalObjects: {}
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/Interactive/Runtime/Senders/SendOnBecameVisible.cs
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:4e069facd9e6967d46a9d24be8fa583ccfefd82445a681099309c59778c5d3fd
+size 479

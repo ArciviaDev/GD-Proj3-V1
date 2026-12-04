@@ -1,15 +1,3 @@
-fileFormatVersion: 2
-guid: 26f7584ec6c1c0446b5874c58f92bedb
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 11400000
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/ProBuilder Data/Default Material Palette.asset
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:57380e0b88d2b4bc78e0ba49ded054470e0ca2ee6a222cb8379b89144fe9c497
+size 421

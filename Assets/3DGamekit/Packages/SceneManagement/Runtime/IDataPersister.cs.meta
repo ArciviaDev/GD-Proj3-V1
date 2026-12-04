@@ -1,18 +1,3 @@
-fileFormatVersion: 2
-guid: c39c99586ddaad34aa97df2a339d5b91
-MonoImporter:
-  externalObjects: {}
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 115747
-  packageName: 3D Game Kit | 3D Sample Project
-  packageVersion: 1.9.5
-  assetPath: Assets/3DGamekit/Packages/SceneManagement/Runtime/IDataPersister.cs
-  uploadId: 990576
+version https://git-lfs.github.com/spec/v1
+oid sha256:5d5d736414f9a47cd5c90a81d3015dc2acb68f933d7d660fb308646cfda62c18
+size 470
